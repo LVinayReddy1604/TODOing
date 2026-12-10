@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TODOing</string>
+    <string name="widget_description">Your day at a glance: tasks, events &amp; birthdays ✨</string>
+    <string name="widget_label">TODOing · Today</string>
+</resources>

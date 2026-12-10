@@ -1,0 +1,38 @@
+# Gradle / build output
+.gradle/
+.kotlin/
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Local machine config
+local.properties
+*.iml
+.DS_Store
+
+# IDE (keep shared code style / run configs if added later)
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+/.idea/shelf
+/.idea/studiobot.xml
+
+# Secrets — never commit these
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+
+# Local logs and agent scratch files
+*.log
+build-log.txt
+build-err.txt
+test-log.txt
+.agent/
+/.idea/claudeCodeTabState.xml

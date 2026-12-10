@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded checkbox -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,32h26a10,10 0,0 1,10 10v26a10,10 0,0 1,-10 10h-26a10,10 0,0 1,-10 -10v-26a10,10 0,0 1,10 -10z"
+        android:strokeWidth="6"
+        android:strokeColor="#F2FFFFFF" />
+    <!-- Check shadow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41.5,56.5L51.5,66.5L81.5,31.5"
+        android:strokeWidth="9"
+        android:strokeColor="#55000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Lime check breaking out of the box -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,55L50,65L80,30"
+        android:strokeWidth="9"
+        android:strokeColor="#FFC6FF3D"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Sparkle -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M27,21Q28.2,26.8 34,28Q28.2,29.2 27,35Q25.8,29.2 20,28Q25.8,26.8 27,21z" />
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M80,74Q80.7,77.3 84,78Q80.7,78.7 80,82Q79.3,78.7 76,78Q79.3,77.3 80,74z" />
+</vector>
